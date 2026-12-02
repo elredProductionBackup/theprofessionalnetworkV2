@@ -100,7 +100,7 @@ export default function PlanPicker({ course, id, className = "" }) {
         </Link>
       )}
 
-      <ul className="mt-7 space-y-3 border-t border-line pt-6">
+      {/* <ul className="mt-7 space-y-3 border-t border-line pt-6">
         {(plan.benefits || course.includes).map((item) => (
           <li key={item} className="flex gap-3 text-[15px] leading-snug text-ink-2">
             <svg viewBox="0 0 20 20" className="mt-[2px] h-[18px] w-[18px] shrink-0 text-red" fill="none" aria-hidden="true">
@@ -109,7 +109,7 @@ export default function PlanPicker({ course, id, className = "" }) {
             {item}
           </li>
         ))}
-      </ul>
+      </ul> */}
 
       <p className="fine mt-6">
         Secure checkout. Access details arrive by email once payment is confirmed. See our{" "}
